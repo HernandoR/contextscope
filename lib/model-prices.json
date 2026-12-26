@@ -1,7 +1,7 @@
 {
   "_source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "_supplementalSource": "https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.1 and Opus 5.5 verified 2026-09-22)",
-  "_refreshedAt": "2026-11-14T14:35:53.789Z",
+  "_refreshedAt": "2026-12-26T14:31:36.110Z",
   "_description": "Anthropic model prices in USD per token (input, output, cache_read, cache_creation 5min default). Refresh with `npm run refresh-prices`.",
   "models": {
     "claude-3-7-sonnet-20250219": {
@@ -193,6 +193,13 @@
       "cache_creation_5m": 0.000005,
       "cache_creation_1h": 0.000008
     },
+    "claude-opus-5-6": {
+      "input": 0.000004,
+      "output": 0.00002,
+      "cache_read": 2e-7,
+      "cache_creation_5m": 0.000005,
+      "cache_creation_1h": 0.000008
+    },
     "claude-sonnet-4-20250514": {
       "input": 0.000003,
       "output": 0.000015,
@@ -229,6 +236,13 @@
       "cache_creation_1h": 0.000004
     },
     "claude-sonnet-5-5": {
+      "input": 0.000002,
+      "output": 0.00001,
+      "cache_read": 1e-7,
+      "cache_creation_5m": 0.0000025,
+      "cache_creation_1h": 0.000004
+    },
+    "claude-sonnet-5-6": {
       "input": 0.000002,
       "output": 0.00001,
       "cache_read": 1e-7,
